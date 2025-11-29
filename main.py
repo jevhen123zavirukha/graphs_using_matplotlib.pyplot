@@ -1,11 +1,24 @@
 import matplotlib.pyplot as plt
 import numpy as np
 
-print("1) Direct Proportionality Graph")
-print("2) Inverse Proportionality Graph\n")
 
-question = input("Enter (1 or 2)\n>>>> ")
+list_of_commands = ["Direct Proportionality Graph", "Inverse Proportionality Graph",
+                    "Linear Function",
+                    ]
 
+i = 1
+for command in list_of_commands:
+    print(f"{i}) {command}")
+    i += 1
+
+i -= 1
+print()
+
+question = input("Enter (1 or 2 or...)\n>>>> ")
+
+# ---------------------------
+# 1) Direct Proportionality Graph
+# ---------------------------
 if question == "1":
     k = 2 * 3
 
@@ -20,6 +33,9 @@ if question == "1":
 
     plt.show()
 
+# ---------------------------
+# 2) Inverse Proportionality Graph
+# ---------------------------
 elif question == "2":
     k = 2 / 3
     k = round(k, 2)
@@ -34,5 +50,21 @@ elif question == "2":
 
     plt.show()
 
+# ---------------------------
+# 3) Linear Function
+# ---------------------------
+elif question == "3":
+    a = float(input("Enter a: "))
+    b = float(input("Enter b: "))
+    x = np.linspace(-10, 10, 200)
+    y = a * x + b
+
+    plt.plot(x, y)
+    plt.title(f"Linear Function: y = {a}x + {b}")
+    plt.xlabel("x")
+    plt.ylabel(f"y = {a}x + {b}")
+    plt.grid(True)
+    plt.show()
+
 else:
-    print("Invalid input. Enter 1 or 2.")
+    print(f"Invalid input. Enter number 1–{i}.")

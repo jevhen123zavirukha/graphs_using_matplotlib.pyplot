@@ -1,0 +1,5 @@
+![ image alt ](https://github.com/jevhen123zavirukha/graphs_using_matplotlib.pyplot/blob/main/images/Direct%20Proportionality%20Graph.png)
+![ image alt ](https://github.com/jevhen123zavirukha/graphs_using_matplotlib.pyplot/blob/main/images/Inverse%20Proportionality%20Graph.png)
+![ image alt ](https://github.com/jevhen123zavirukha/graphs_using_matplotlib.pyplot/blob/main/images/Linear%20Function.png)
+![ image alt ](https://github.com/jevhen123zavirukha/graphs_using_matplotlib.pyplot/blob/main/images/Quadratic%20Function.png)
+![ image alt ](https://github.com/jevhen123zavirukha/graphs_using_matplotlib.pyplot/blob/main/images/Square%20root%20Function.png)

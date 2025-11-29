@@ -3,7 +3,8 @@ import numpy as np
 
 
 list_of_commands = ["Direct Proportionality Graph", "Inverse Proportionality Graph",
-                    "Linear Function",
+                    "Linear Function", "Quadratic Function", "Square root Function",
+
                     ]
 
 i = 1
@@ -63,6 +64,37 @@ elif question == "3":
     plt.title(f"Linear Function: y = {a}x + {b}")
     plt.xlabel("x")
     plt.ylabel(f"y = {a}x + {b}")
+    plt.grid(True)
+    plt.show()
+
+# ---------------------------
+# 4) Quadratic Function
+# ---------------------------
+elif question == "4":
+    a = float(input("Enter a: "))
+    b = float(input("Enter b: "))
+    c = float(input("Enter c: "))
+    x = np.linspace(-10, 10, 400)
+    y = a*x**2 + b*x + c
+
+    plt.plot(x, y)
+    plt.title(f"Quadratic Function: y = {a}x² + {b}x + {c}")
+    plt.xlabel("x")
+    plt.ylabel(f"y = {a}x² + {b}x + {c}")
+    plt.grid(True)
+    plt.show()
+
+# ---------------------------
+# 5) Square root Function
+# ---------------------------
+elif question == "5":
+    x = np.linspace(0, 25, 200)
+    y = np.sqrt(x)
+
+    plt.plot(x, y)
+    plt.title("Square Root Function: y = √x")
+    plt.xlabel("x")
+    plt.ylabel("y = √x")
     plt.grid(True)
     plt.show()
 
